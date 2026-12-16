@@ -1,0 +1,4 @@
+# The demo project's env files hold FAKE values and are committed on purpose,
+# so the README example can be re-run after a clone.
+!demo-project/.env
+!demo-project/.env.example

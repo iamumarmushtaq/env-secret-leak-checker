@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-secret-leak-checker"
+version = "0.1.0"
+description = "Find leaked API keys, tokens and passwords in a project folder, with every value masked."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["secret-scanning", "secrets", "dotenv", "devsecops", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/env-secret-leak-checker"
+
+[project.scripts]
+env-secret-leak-checker = "env_secret_leak_checker:main"
+
+[tool.setuptools]
+py-modules = ["env_secret_leak_checker"]
